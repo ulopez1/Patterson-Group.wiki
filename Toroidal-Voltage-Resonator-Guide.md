@@ -7,3 +7,4 @@ A transformer is a device that transfers electrical energy between circuits. The
 Transformers use the law of the conservation of energy, which states that energy cannot be created or destroyed. Therefore, the total power output is equal to the power input. Real transformers experience losses in output power due to factors like winding resistance, eddy currents, and heat.
 
 
+
