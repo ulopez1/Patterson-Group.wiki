@@ -48,22 +48,23 @@ The core material that will be used in this guide is a micrometal powdered iron,
 
 Transformer cores come in different shapes according to the required functionality of the transformer. For our purposes, a toroidal core will be used, as it has high energy efficiency and is simplest to construct. 
 
-## Significant Parameters in a Toroidal Transformer
-### Number of Windings
+# Significant Parameters in a Toroidal Transformer
+## Number of Windings
 The ratio of the number of secondary and primary windings affects the secondary voltage, the resonant frequency, and the quality factor. The change in secondary voltage is predicted by:
 
 [Ratio between primary and secondary voltage, and primary and secondary turns]: #
 <div align="center">
 <img width="137" height="65" alt="image" src="https://github.com/user-attachments/assets/708812d3-f8eb-4716-b8c0-c473023737fe" />
 </div>
+
 [Different number of windings of toroidal transformers photo]: #
 <div align="center">
 <img width="620" height="208" alt="image" src="https://github.com/user-attachments/assets/91685653-11a9-4d1e-89f5-4cee5a7075aa" />
 
-32 secondary windings (left) and 16 secondary windings (right)
+*32 secondary windings (left) and 16 secondary windings (right)*
 </div>
 
-### Secondary Windings Coverage
+## Secondary Windings Coverage
 The angle covered by the secondary windings affects the resonant frequency, the quality factor, and energy efficiency. 
 
 [Different area coverage of toroidal transformers photo]: #
@@ -72,3 +73,99 @@ The angle covered by the secondary windings affects the resonant frequency, the 
 
 *Maximum secondary winding coverage (left) and 180° of secondary winding coverage (right)*
 </div>
+
+## Length of Wire
+The length of the wire, which includes the wire in the windings, affects the resonant frequency, quality factor, and energy efficiency.
+
+[Different length wires of toroidal transformers]: # 
+<div align="center">
+<img width="734" height="143" alt="image" src="https://github.com/user-attachments/assets/32d9d786-0a2f-4b60-b788-06b1d385b9e1" />
+
+*Shorter secondary wire (top) and longer secondary wire (bottom)*
+</div>
+
+## Toroid Size
+Toroid size affects the resonant frequency and the efficiency. 
+
+[Different-sized cores of toroidal transformers]: #
+<div align="center">
+<img width="618" height="203" alt="image" src="https://github.com/user-attachments/assets/1ceee001-4ad8-4ed7-af9e-60d985866307" />
+
+*Large toroid core (left) and smaller toroid core (right)*
+</div>
+
+## Distance Between Primary and Secondary Windings
+The distance between the primary and secondary windings affects the energy efficiency.
+
+[Different distances between primary and secondary coils on a toroidal transformer]: #
+<div align="center">
+<img width="620" height="203" alt="image" src="https://github.com/user-attachments/assets/e1d57976-197f-4e04-ac18-5de7e490144b" />
+
+*Large (left) and small (right) distances between primary and secondary windings*
+</div>
+
+## Relationships Between Parameters and Qualities of Transformer
+
+[Table showing the trends of the qualities of transformers as the parameters are changed]: #
+<div align="center">
+<img width="721" height="651" alt="image" src="https://github.com/user-attachments/assets/f7c9a5ef-392a-4431-8f68-599d4a5cc3aa" />
+</div>
+
+# Data on Different Transformers
+
+## Resonant Frequencies and Quality Factors for Different Numbers of Secondary Windings (Toroid with inner radius 1.2 in. and outer radius 2 in., 2 primary windings)
+
+[Resonant Frequencies and Quality Factors for Different Numbers of Secondary Windings (Toroid with inner radius 1.2 in. and outer radius 2 in., 2 primary windings)]: #
+
+<div align="center">
+<img width="739" height="598" alt="image" src="https://github.com/user-attachments/assets/6ae4728a-69e1-48d4-9d02-d159f65383f8" />
+</div>
+
+<div align="center">
+<img width="400" height="276" alt="image" src="https://github.com/user-attachments/assets/e646144d-8e86-463e-92b7-7f1192fc275c" />
+</div>
+
+## Resonant Frequencies and Quality Factors for Different Lengths of Secondary Wire (Toroid with inner radius 0.55 in. and outer radius 1.05 in., 2 primary windings)
+
+[Resonant Frequencies and Quality Factors for Different Lengths of Secondary Wire (Toroid with inner radius 0.55 in. and outer radius 1.05 in., 2 primary windings)]: #
+<div align="center">
+<img width="757" height="276" alt="image" src="https://github.com/user-attachments/assets/9a708984-e610-4cff-96be-4efbe96c176b" />
+</div>
+
+## Voltage and Efficiency for Different Numbers of Secondary Windings (Toroid with inner radius 1.2 in. and outer radius 2 in., 2 primary windings)
+
+
+<div align="center">
+<img width="723" height="722" alt="image" src="https://github.com/user-attachments/assets/42dbaa03-a662-4fc5-8a83-731865819e6d" />
+</div>
+
+<div align="center">
+<img width="401" height="313" alt="image" src="https://github.com/user-attachments/assets/4672ad33-e81c-45a8-b681-4ce11afa02c3" />
+</div>
+
+## Voltage and Efficiency for Different Numbers of Secondary Windings (Toroid with inner radius 0.55 in. and outer radius 1.05 in., 2 primary windings)
+<div align="center">
+<img width="723" height="354" alt="image" src="https://github.com/user-attachments/assets/616b8081-ddcc-4d7c-9a5b-3607c0d46d6e" />
+</div>
+
+# How to Make a Step-Up Toroidal Transformer
+
+## Materials Needed
+* Micrometal Powdered Iron Toroid core 
+* Insulated copper wire
+* Wire cutter
+* Wire stripper
+
+## Designing Process
+Before making the transformer, you should know what these values should be:
+* Secondary voltage
+* Resonant frequency
+* Quality factor
+
+If you want a specific secondary voltage, then you need to choose the right ratio of secondary to primary windings by using 
+<div align="center">
+<img width="137" height="65" alt="image" src="https://github.com/user-attachments/assets/708812d3-f8eb-4716-b8c0-c473023737fe" />
+</div>
+
+
+
