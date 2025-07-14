@@ -1,5 +1,6 @@
 # Introduction 
-
+* joe
+  * joe
 The issue of having a desired voltage that differs from available voltage sources can be solved with transformers. Although they can be purchased, it may be challenging to find one that meets your specific needs. Thankfully, they are simple enough to make. This guide focuses specifically on powdered micrometal toroidal transformers with resonant frequencies from 1 MHz to 8 MHz.
 
 # What is a Transformer?
@@ -162,10 +163,96 @@ Before making the transformer, you should know what these values should be:
 * Resonant frequency
 * Quality factor
 
-If you want a specific secondary voltage, then you need to choose the right ratio of secondary to primary windings by using 
+If you want a specific secondary voltage, then you need to choose the right ratio of secondary to primary windings by using
+ 
+[Ratio between primary and secondary voltage, and primary and secondary windings]: #
 <div align="center">
 <img width="137" height="65" alt="image" src="https://github.com/user-attachments/assets/708812d3-f8eb-4716-b8c0-c473023737fe" />
 </div>
 
+If you want a high resonant frequency, you will want to maximize the secondary winding coverage as well as minimize the number of secondary windings.
+To achieve a low resonant frequency, you will want to minimize the secondary winding coverage as well as maximize the number of secondary windings.
+To achieve large quality factors, a high number of secondary windings and a low area coverage by the windings are desirable.
+Low quality factors are achieved with a low amount of secondary windings, as well as high area coverage by the windings.
 
 
+# Example: Building a Toroid Step-Up Transformer
+For this guide, I will walk through the process of making a step-up toroidal transformer. I will try to achieve these qualities:
+* Secondary voltage is ten times greater than the primary voltage.
+* Resonant Frequency at 1 MHz
+* Q value around 100
+
+Since the secondary voltage will be ten times greater than the primary voltage, this means the ratio of secondary windings to primary windings should equal ten. This is given by:
+
+[Ratio between primary and secondary voltage, and primary and secondary windings]: #
+<div align="center">
+<img width="137" height="65" alt="image" src="https://github.com/user-attachments/assets/708812d3-f8eb-4716-b8c0-c473023737fe" />
+</div>
+
+However, because the transformer will most likely not be operating at 100% energy efficiency, the ratio of secondary to primary windings will need to be higher than 10. I will account for this design consideration at the end, since adjusting the number of windings affects the secondary voltage more than anything else.
+
+
+Since the specifications call for a low resonant frequency and a high quality factor, I will recall the following trends to make decisions in the design:
+Resonant frequency decreases as: 
+** Toroid size decreases
+Secondary wire length increases
+Winding coverage decreases
+The number of secondary windings increases
+The quality factor increases as:
+Toroid size decreases
+Secondary wire length decreases
+Winding coverage decreases
+The number of secondary windings increases
+
+* Resonant frequency decreases as: 
+  * Toroid size decreases
+  * Secondary wire length increases
+  * Winding coverage decreases
+  * The number of secondary windings increases
+* The quality factor increases as:
+  * Toroid size decreases
+  * Secondary wire length decreases
+  * Winding coverage decreases
+  * The number of secondary windings increases
+
+The ideal design would therefore have a small toroid, a long secondary wire length, low winding coverage, and a large number of secondary windings. However, you can only condense a finite amount of windings into one area, so we will have to use the large toroid. Additionally, while wire length does play a role in the resonant frequency and quality factor, it is not as effective as the number of windings.
+
+To keep things simple, I’ll focus on the number of secondary windings and their coverage. I’ll also only use a primary voltage of 1 volt (peak to peak).
+
+## First Iteration
+<div align="center">
+<img width="629" height="238" alt="image" src="https://github.com/user-attachments/assets/509cc2b7-61f5-4495-9a5f-6001fe9a1e7b" />
+</div>
+The resonant frequency is a bit too high, so I’ll try decreasing the secondary windings’ coverage.
+
+## Second Iteration
+<div align="center">
+<img width="632" height="236" alt="image" src="https://github.com/user-attachments/assets/f90503d7-9232-41b1-b7c4-b2931cfcf288" />
+</div>
+Due to the thickness of the wire and the space on the toroid, 300° was the least amount of coverage I could achieve on the windings. Next, I’ll increase the number of secondary windings
+
+## Third Iteration
+<div align="center">
+<img width="632" height="599" alt="image" src="https://github.com/user-attachments/assets/09379fe0-2d43-46e9-bed6-7af93d98695c" />
+</div>
+
+This appears to be the maximum amount of winding I can fit onto the toroid with 20-gauge wire. At this point, I can decrease the resonant frequency by increasing the length of the wire. However, this will likely not have a significant enough effect to get the resonant frequency down to 1 MHz. For this reason, I will construct another toroidal transformer using 24-gauge wire with the hopes that more windings can fit onto it.
+
+## Fourth Iteration
+<div align="center">
+<img width="628" height="234" alt="image" src="https://github.com/user-attachments/assets/e4d7b9f7-c927-42a9-8aaa-83e635be5c35" />
+</div>
+
+We’re getting closer to our desired qualities! Next, I’ll increase the number of secondary windings.
+
+## Fifth Iteration
+In this design, I used tape to keep the windings in place. 
+
+<div align="center">
+<img width="630" height="577" alt="image" src="https://github.com/user-attachments/assets/fd1b2751-ecf2-4d9e-98b8-6764178a18c6" />
+</div>
+
+This result is close enough to our desired qualities. There are some key takeaways from this:
+* The most effective way to get a low resonant frequency is by adding lots of secondary coils
+* Increasing the length of the wire isn’t incredibly effective at decreasing the resonant frequency or quality factor.
+* The energy efficiency is lower when there are only two primary windings
