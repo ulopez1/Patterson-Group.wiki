@@ -1,6 +1,5 @@
 # Introduction 
-* joe
-  * joe
+
 The issue of having a desired voltage that differs from available voltage sources can be solved with transformers. Although they can be purchased, it may be challenging to find one that meets your specific needs. Thankfully, they are simple enough to make. This guide focuses specifically on powdered micrometal toroidal transformers with resonant frequencies from 1 MHz to 8 MHz.
 
 # What is a Transformer?
