@@ -11,4 +11,7 @@ To create a new page, click the button that says 'New Page' in the top right cor
 
 ## Editing a Page
 
-To edit a page, click the 'Edit Page
+To edit a page, click the 'Edit' button in the top right corner of the page you wish to edit.
+<kbd>
+
+</kbd>
