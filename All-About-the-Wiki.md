@@ -6,5 +6,9 @@ Editing the wiki can be as simple as clicking a button and entering some text. H
 
 To create a new page, click the button that says 'New Page' in the top right corner.
 <kbd>
-<img width="1250" height="381" alt="image" src="https://github.com/user-attachments/assets/426e39f5-afbd-4a50-87e2-83b80cdf3acb" /> 
+<img width="1371" height="472" alt="image" src="https://github.com/user-attachments/assets/b930ca9f-b44b-441d-85f0-e3e22b75d453" /> 
 </kbd>
+
+## Editing a Page
+
+To edit a page, click the 'Edit Page
